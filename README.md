@@ -9,10 +9,6 @@
     <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
     <img width="400" src="https://github-readme-streak-stats-six-peach.vercel.app?user=KaguyaRing&theme=transparent&hide_border=true&locale=zh_Hans&date_format=%5BY.%5Dn.j" alt="Streak Stats" title="Streak Stats" />
 </p>
-<p align="center">
-    <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-    <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=KaguyaRing&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph" alt="Activity Graph" title="Activity Graph" />
-</p>
 
 <p align="center">
     <!-- https://github.com/badges/shields --> 
