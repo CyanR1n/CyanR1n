@@ -22,7 +22,7 @@
 ---
 ## 📬 联系方式
 
-- 📫 邮箱：[KaguyaRing@Outlook.com](mailto:KaguyaRing@Outlook.com)(暂时,后续会申请并更换其他邮箱)
+- 📫 邮箱：[CyanR1n@Outlook.com](mailto:CyanR1n@Outlook.com)
 
 ## 📬小群体
 
