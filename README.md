@@ -12,7 +12,7 @@
 
 <p align="center">
     <!-- https://github.com/badges/shields --> 
-    <a href="https://github.com/KaguyaRing"><img src="https://img.shields.io/badge/GitHub-KaguyaRing-blue?logo=github" alt="GitHub" title="GitHub" /></a>
+    <a href="https://github.com/CyanRin"><img src="https://img.shields.io/badge/GitHub-KaguyaRing-blue?logo=github" alt="GitHub" title="GitHub" /></a>
     <a href="https://space.bilibili.com/443211409"><img src="https://img.shields.io/badge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-KaguyaRing-pink?logo=bilibili" alt="哔哩哔哩" title="哔哩哔哩" /></a>
     <!-- https://github.com/antonkomarev/github-profile-views-counter -->
     <a href="https://github.com/KaguyaRing"><img src="https://komarev.com/ghpvc/?username=KaguyaRing&label=Profile+Views" alt="Profile Views" title="Profile Views" /></a>
@@ -22,7 +22,7 @@
 ---
 ## 📬 联系方式
 
-- 📫 邮箱：[KaguyaRing@Outlook.com](mailto:KaguyaRing@Outlook.com)
+- 📫 邮箱：[KaguyaRing@Outlook.com](mailto:KaguyaRing@Outlook.com)(暂时,后续会申请并更换其他邮箱)
 
 ## 📬小群体
 
